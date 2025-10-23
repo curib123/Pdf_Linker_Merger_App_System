@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.log
+*.spec
+build/
+dist/
+
+# OS/shortcuts
+.DS_Store
+Thumbs.db
+*.lnk
+desktop.ini

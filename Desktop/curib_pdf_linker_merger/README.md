@@ -42,7 +42,7 @@ pyinstaller --noconsole --name "PDF Joiner & Organizer" `
   --add-data "assets\icon.svg;assets" `
   --onefile pdf_link_merge.py           
 
-python pdf_link_merge.py
+python pdf_link_merge.py 
 ```
 
 Output binary will be in `dist/`.

@@ -109,7 +109,7 @@ class DragDropList(QListWidget):
     def dragMoveEvent(self, e):
         if e.mimeData().hasUrls():
             e.acceptProposedAction(); return
-        super().dragMoveEvent(e)
+        super().dragMoveEvent(e)    
 
     def dropEvent(self, e):
         if e.mimeData().hasUrls():
